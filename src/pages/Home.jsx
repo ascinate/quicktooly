@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Search, ChevronDown, ChevronUp } from 'lucide-react';
 import ToolCard from '../components/ToolCard';
+import AdSensePlaceholder from '../components/AdSensePlaceholder';
 import { getAllTools } from '../services/toolService';
 
 const Home = () => {
@@ -90,6 +91,11 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Ad Placement: Top Banner */}
+      <div className="container px-4">
+        <AdSensePlaceholder format="horizontal" />
+      </div>
+
       {/* Categories & Tools Section */}
       <section id="tools" className="container" style={{ padding: '4rem 1.5rem' }}>
         <div className="flex items-center justify-between mb-4">
@@ -147,6 +153,11 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* Ad Placement: Bottom Banner */}
+      <div className="container px-4">
+        <AdSensePlaceholder format="horizontal" />
+      </div>
 
       {/* FAQ Section */}
       <section id="faq" className="container" style={{ padding: '4rem 1.5rem 6rem' }}>

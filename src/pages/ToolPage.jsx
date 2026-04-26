@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { getToolBySlug } from '../services/toolService';
 import { fallbackTools } from '../data/fallbackTools';
 import { ArrowLeft } from 'lucide-react';
+import AdSensePlaceholder from '../components/AdSensePlaceholder';
 
 // Lazy loading tools (we will implement these next)
 import AgeCalculator from '../tools/AgeCalculator';
@@ -97,10 +98,14 @@ const ToolPage = () => {
         </p>
       </div>
 
+      <AdSensePlaceholder format="horizontal" />
+
       {/* Actual Tool UI Component */}
       <div className="glass-card mb-4" style={{ padding: '2rem' }}>
         {renderToolComponent()}
       </div>
+
+      <AdSensePlaceholder format="horizontal" />
 
       {/* SEO Content & Information */}
       <div className="glass-card mb-4" style={{ padding: '2rem' }}>
